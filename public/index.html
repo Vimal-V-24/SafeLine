@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SafeLine — Check In</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <span class="mark">SafeLine</span>
+    <a class="counselor-link" href="dashboard.html">Counselor sign in →</a>
+  </header>
+
+  <main class="card" id="checkinView">
+    <p class="eyebrow">Daily check-in</p>
+    <h1>How are things, really?</h1>
+    <p class="sub">Write a sentence or a paragraph. Whatever's true right now. Nobody else sees your name.</p>
+
+    <form id="checkinForm">
+      <label for="alias" class="field-label">First name or nickname (optional)</label>
+      <input id="alias" name="alias" type="text" maxlength="60" placeholder="Leave blank to stay anonymous" />
+
+      <label for="message" class="field-label">What's going on</label>
+      <textarea id="message" name="message" rows="6" maxlength="2000" required
+        placeholder="Take your time. There's no wrong way to answer this."></textarea>
+      <div class="ring" aria-hidden="true"></div>
+
+      <button type="submit" id="submitBtn">Send check-in</button>
+    </form>
+  </main>
+
+  <section class="card hidden" id="resultView">
+    <div id="resultInner"></div>
+    <button class="ghost-btn" id="backBtn">← Back to check-in</button>
+  </section>
+
+  <footer class="foot">
+    <p>If you are in immediate danger, call your local emergency number now.</p>
+  </footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

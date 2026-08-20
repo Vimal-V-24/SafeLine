@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SafeLine — Counselor Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <span class="mark">SafeLine</span>
+    <a class="counselor-link" href="index.html">← Back to check-in</a>
+  </header>
+
+  <main class="card login-card" id="loginView">
+    <p class="eyebrow">Counselor access</p>
+    <h1>Sign in</h1>
+    <p class="sub">Authenticated access only. Session expires after 30 minutes.</p>
+    <form id="loginForm">
+      <label for="password" class="field-label">Password</label>
+      <input id="password" type="password" required autocomplete="current-password" />
+      <button type="submit">Sign in</button>
+      <p class="error-msg" id="loginError"></p>
+    </form>
+  </main>
+
+  <main class="hidden" id="listView">
+    <div class="card" style="margin-bottom:20px;">
+      <p class="eyebrow">Counselor dashboard</p>
+      <h1 style="font-size:1.6rem;">Recent check-ins</h1>
+      <p class="sub" style="margin-bottom:0;">Sorted newest first. Messages are decrypted only for this authenticated view.</p>
+    </div>
+    <div id="entries"></div>
+  </main>
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+node_modules/
+.env
+data/checkins.json
+.vscode/

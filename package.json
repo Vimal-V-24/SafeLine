@@ -1,0 +1,17 @@
+{
+  "name": "safeline",
+  "version": "1.0.0",
+  "description": "Campus crisis check-in app with encrypted storage and real-time risk escalation",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5",
+    "bcryptjs": "^2.4.3",
+    "express-rate-limit": "^7.4.0"
+  }
+}
